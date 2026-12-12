@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.5/AIMSYNC-v2.6.5-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.6.5-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.6/AIMSYNC-v2.6.6-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.6.6-GUI-Windows.zip",
  "notes": [
+  "POLLING NUM LUGAR SÓ + TIRO SEM MENU + MACRO YY COM 2 TECLAS (build 32, 2026-12-12, versão 2.6.6): o Polling Rate agora fica só no painel Perfil de Configuração, em Configurações — modo Automático/Manual, seletor de Hz (125/500/1000/2000/4000/8000, só no Manual; escolher o Hz já salva como manual), botão Sincronizar e a origem, tudo no mesmo painel, sem bloco no trilho e sem resumo duplicado em Perfis. Topo corrigido, sem avatar duplicado, e Configurações abre direto pela engrenagem. Convite do Discord atualizado. TIRO SEM MENU: o Auto Ping vem desligado por padrão (ligado, no estande de tiro ele abria a opção CONFIGURAR ALVO ao atirar) e o cartão/modal avisam isso para quem já usa; a Macro YY não dispara mais pela roda enquanto você atira (roda tocada sem querer no meio do tiro não troca de arma), e a roda também não gera mais o pulso padrão de D-pad durante o tiro. MACRO YY: na engrenagem você escolhe 2 teclas de gatilho (Tecla 1 e Tecla 2, qualquer uma dispara; padrão ScrollUp/ScrollDown), trocar tecla de macro pede confirmação (Trocar tecla para X? Cancelar/Salvar) para clique acidental não mudar nada, e tem botão Voltar ao padrão. Motor v1.6.11. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "AJUSTES NA TELA DE PAGAMENTO E TEXTOS (build 31, 2026-12-12, versão 2.6.5): ajustes na tela de pagamento e textos. O motor continua v1.6.10, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "RÓTULOS DE DIREÇÃO + AIM BUFFED EXTREMO SUAVE (build 30, 2026-12-12, versão 2.6.4): em Configurações, cada função agora diz pra que lado é, embaixo do nome — Sensibilidade X (esquerda/direita, virar a mira pros lados), Sensibilidade Y (cima/baixo), Recoil Eixo Y (negativo puxa pra baixo, positivo pra cima) e Recoil Eixo X (negativo pra esquerda, positivo pra direita). A engrenagem do Aim Buffed em Macros ganhou seletor de nível Leve/Forte/Extremo (dourado = selecionado, salvo por perfil): o Forte é o padrão de sempre; o Extremo é suave — oscilação menor e mais rápida (amplitude 0,18, frequência 4,0 Hz) pra assistência de mira ficar engajada sem a mira tremer. Ajuste manual nas barrinhas continua valendo (vira nível personalizado). O motor subiu para v1.6.10. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "CONFERÊNCIA DE LICENÇA DO MOTOR + SENSIBILIDADE 100–3000 (build 29, 2026-12-12, versão 2.6.3): o motor de emulação (v1.6.9) agora confere a licença no endereço certo do servidor — antes ele chamava uma rota que não existia e caía sempre no cache offline; a tela do app já conferia certo. Em Configurações, a Sensibilidade X e Y agora é digitável na escala de milhar (100 a 3000; 1500 equivale ao antigo 1,50) com barrinha de arrastar e bolinha branca grande sincronizada com o número; o Controle de Recoil (Eixo Y e Eixo X) ganhou barrinha de -100 a +100 com o zero no meio, também sincronizada com o campo numérico. Os perfis existentes não mudam de comportamento — a conversão é só na tela. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
@@ -36,9 +37,9 @@
  "releaseDate": "2026-12-12",
  "releaseUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/AIMSYNCEMULADOR/AIMSYNC/main/updates/version.json",
- "sha256": "340298aa9fac8fac485055b8212af6af0d0bea23d534c48a465a7021f66c1011",
+ "sha256": "9c0ab23e7d648595a446954857dd564f42c4f16d315887390cf29ff7b089b8a3",
  "sha256Of": "AIMSYNC.exe (o exe novo dentro do zip)",
  "source": "A partir da v2.1.1 o zip vai para o GitHub Releases (autorizado pelo Caique) e o app consulta o manifesto remoto em raw.githubusercontent.com. O exe procura o zip na pasta do AIMSYNC primeiro e só depois tenta a URL do manifesto. Sem internet ou sem repo, continua valendo: coloque o zip novo na pasta do AIMSYNC e clique em Atualizar na opção 5 — o atualizador troca os arquivos e reabre o app sozinho.",
- "version": "1.6.10",
- "sha256Zip": "b3df54ff538b3136566879fc12b3763deee1228354bdea5602010aab9e112c8a"
+ "version": "1.6.11",
+ "sha256Zip": "6d6c672d2385932ff09ff94386d31fc48d8420a9981e4e5a7c092c3a2795ccd9"
 }
