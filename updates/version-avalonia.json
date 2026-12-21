@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.6/AIMSYNC-v2.6.6-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.6.6-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.7/AIMSYNC-v2.6.7-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.6.7-GUI-Windows.zip",
  "notes": [
+  "LOGIN AUTOMÁTICO NA INSTALAÇÃO NOVA (build 33, 2026-12-21, versão 2.6.7): o endereço oficial do servidor de contas já vem embutido no app — instalação nova entra direto, sem configurar nada, e quem já usa o AIMSYNC mantém tudo como está. Motor de emulação v1.6.11, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação. Tela mais limpa. Nova aba Licença: tudo da sua licença numa aba só, com tempo restante e renovação. Minimizar para a bandeja e fechar com confirmação.",
   "POLLING NUM LUGAR SÓ + TIRO SEM MENU + MACRO YY COM 2 TECLAS (build 32, 2026-12-12, versão 2.6.6): o Polling Rate agora fica só no painel Perfil de Configuração, em Configurações — modo Automático/Manual, seletor de Hz (125/500/1000/2000/4000/8000, só no Manual; escolher o Hz já salva como manual), botão Sincronizar e a origem, tudo no mesmo painel, sem bloco no trilho e sem resumo duplicado em Perfis. Topo corrigido, sem avatar duplicado, e Configurações abre direto pela engrenagem. Convite do Discord atualizado. TIRO SEM MENU: o Auto Ping vem desligado por padrão (ligado, no estande de tiro ele abria a opção CONFIGURAR ALVO ao atirar) e o cartão/modal avisam isso para quem já usa; a Macro YY não dispara mais pela roda enquanto você atira (roda tocada sem querer no meio do tiro não troca de arma), e a roda também não gera mais o pulso padrão de D-pad durante o tiro. MACRO YY: na engrenagem você escolhe 2 teclas de gatilho (Tecla 1 e Tecla 2, qualquer uma dispara; padrão ScrollUp/ScrollDown), trocar tecla de macro pede confirmação (Trocar tecla para X? Cancelar/Salvar) para clique acidental não mudar nada, e tem botão Voltar ao padrão. Motor v1.6.11. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "AJUSTES NA TELA DE PAGAMENTO E TEXTOS (build 31, 2026-12-12, versão 2.6.5): ajustes na tela de pagamento e textos. O motor continua v1.6.10, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "RÓTULOS DE DIREÇÃO + AIM BUFFED EXTREMO SUAVE (build 30, 2026-12-12, versão 2.6.4): em Configurações, cada função agora diz pra que lado é, embaixo do nome — Sensibilidade X (esquerda/direita, virar a mira pros lados), Sensibilidade Y (cima/baixo), Recoil Eixo Y (negativo puxa pra baixo, positivo pra cima) e Recoil Eixo X (negativo pra esquerda, positivo pra direita). A engrenagem do Aim Buffed em Macros ganhou seletor de nível Leve/Forte/Extremo (dourado = selecionado, salvo por perfil): o Forte é o padrão de sempre; o Extremo é suave — oscilação menor e mais rápida (amplitude 0,18, frequência 4,0 Hz) pra assistência de mira ficar engajada sem a mira tremer. Ajuste manual nas barrinhas continua valendo (vira nível personalizado). O motor subiu para v1.6.10. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
@@ -45,11 +46,11 @@
   "Ícone próprio (preto e dourado) no AIMSYNC-GUI.exe e no AIMSYNC.exe — aparece no Explorer, no atalho e na barra de tarefas; a janela também mostra o ícone na barra de título.",
   "Detecção do Interception por teste funcional (interception_create_context) e instalação direta via cmd.exe com reboot — veja o README."
  ],
- "releaseDate": "2026-12-12",
+ "releaseDate": "2026-12-21",
  "releaseUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/AIMSYNCEMULADOR/AIMSYNC/main/updates/version-avalonia.json",
- "sha256": "85c000340624589d190bb84d7e46f222a9e930291349404b80d7df02453ffe80",
+ "sha256": "7f168caf30f16081c1bf99b56c696bbcb66d19073aad1e95e774da8bc321e4ba",
  "sha256Of": "AIMSYNC-GUI.exe",
- "version": "2.6.6",
- "sha256Zip": "6d6c672d2385932ff09ff94386d31fc48d8420a9981e4e5a7c092c3a2795ccd9"
+ "sha256Zip": "0de03c89bfcc81683efaa98bc89a84ea9e393874f81bfcccf4caacc775446b28",
+ "version": "2.6.7"
 }
