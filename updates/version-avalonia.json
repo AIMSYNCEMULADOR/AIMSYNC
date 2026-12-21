@@ -1,7 +1,7 @@
 {
- "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.8/AIMSYNC-v2.6.8-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.6.8-GUI-Windows.zip",
- "notes": [     "NOVO PREÇO DO PLANO MENSAL (build 34, 2026-12-21, versão 2.6.8): o plano mensal passa a R$ 39,99/mês; o vitalício continua R$ 199,90 (pagamento único). Motor de emulação v1.6.11, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
+ "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.9/AIMSYNC-v2.6.9-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.6.9-GUI-Windows.zip",
+ "notes": [     "REMAPEAR CENTRADO + CONFIGURAR BOTÃO SIMPLIFICADO (build 35, 2026-12-21, versão 2.6.9): os botões do Remapear agora ficam centrados em cima da tecla do controle (Y/X/A/B, View/Menu/Guide, D-pad e analógicos clicáveis exatamente onde aparecem, sem brilho em volta da tecla); a tela 'Configurar botão' ficou simplificada, com Toque e Segurar em caixinha tipo Macro YY (liga/desliga + engrenagem, o avançado fica atrás da engrenagem). Motor de emulação v1.6.11, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.", "NOVO PREÇO DO PLANO MENSAL (build 34, 2026-12-21, versão 2.6.8): o plano mensal passa a R$ 39,99/mês; o vitalício continua R$ 199,90 (pagamento único). Motor de emulação v1.6.11, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "LOGIN AUTOMÁTICO NA INSTALAÇÃO NOVA (build 33, 2026-12-21, versão 2.6.7): o endereço oficial do servidor de contas já vem embutido no app — instalação nova entra direto, sem configurar nada, e quem já usa o AIMSYNC mantém tudo como está. Motor de emulação v1.6.11, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação. Tela mais limpa. Nova aba Licença: tudo da sua licença numa aba só, com tempo restante e renovação. Minimizar para a bandeja e fechar com confirmação.",
   "POLLING NUM LUGAR SÓ + TIRO SEM MENU + MACRO YY COM 2 TECLAS (build 32, 2026-12-12, versão 2.6.6): o Polling Rate agora fica só no painel Perfil de Configuração, em Configurações — modo Automático/Manual, seletor de Hz (125/500/1000/2000/4000/8000, só no Manual; escolher o Hz já salva como manual), botão Sincronizar e a origem, tudo no mesmo painel, sem bloco no trilho e sem resumo duplicado em Perfis. Topo corrigido, sem avatar duplicado, e Configurações abre direto pela engrenagem. Convite do Discord atualizado. TIRO SEM MENU: o Auto Ping vem desligado por padrão (ligado, no estande de tiro ele abria a opção CONFIGURAR ALVO ao atirar) e o cartão/modal avisam isso para quem já usa; a Macro YY não dispara mais pela roda enquanto você atira (roda tocada sem querer no meio do tiro não troca de arma), e a roda também não gera mais o pulso padrão de D-pad durante o tiro. MACRO YY: na engrenagem você escolhe 2 teclas de gatilho (Tecla 1 e Tecla 2, qualquer uma dispara; padrão ScrollUp/ScrollDown), trocar tecla de macro pede confirmação (Trocar tecla para X? Cancelar/Salvar) para clique acidental não mudar nada, e tem botão Voltar ao padrão. Motor v1.6.11. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
   "AJUSTES NA TELA DE PAGAMENTO E TEXTOS (build 31, 2026-12-12, versão 2.6.5): ajustes na tela de pagamento e textos. O motor continua v1.6.10, sem mudança. Atualização automática e silenciosa, sem diálogo e nunca no meio da emulação.",
@@ -49,8 +49,8 @@
  "releaseDate": "2026-12-21",
  "releaseUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/AIMSYNCEMULADOR/AIMSYNC/main/updates/version-avalonia.json",
- "sha256": "54de17df2efb2c185bc21c27a9ec521def2dae824ae97fa7d808ca380f8c8f0b",
+ "sha256": "b54bff687a2f4bec747e9b2c3d8dbfabf72a4dd8c415109adb3dc52e2f57e30e",
  "sha256Of": "AIMSYNC-GUI.exe",
- "sha256Zip": "079ed6261cc759bce63c739eaee34cc8bfb9ff491446d8dbcf3a1677b4445145",
- "version": "2.6.8"
+ "sha256Zip": "6ccb47cbb9bd8aa17fc8aca251fa134deb5d10a099bdcaa8c8d15f928d7e78d9",
+ "version": "2.6.9"
 }
